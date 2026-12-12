@@ -50,9 +50,13 @@ The work focused on large-scale spatial mapping and associated GIS-based spatial
 ![Zone 18](Images/Zone_18.jpg)
 ## 8. GIS-Based Spatial Data Workflow
 
-The project involved GIS-based workflows associated with spatial mapping and the organization of geospatial information.
+As part of the Falakata 1:2K Mapping Project, approximately 1,700 building features were digitised within 3 days in the assigned project area. This work involved large-scale GIS digitisation and spatial data handling as part of the mapping workflow.
+Key Achievement:
+Approximately 1,700 buildings digitised.
+Work completed within 3 days.
+Assigned area: Zone No. 18.
 
-![Spatial Data Workflow](Images/06_spatial_data_workflow.png)
+![Spatial Data Workflow](Images/Working.jpg)
 
 ## 9. Final Mapping Output
 
