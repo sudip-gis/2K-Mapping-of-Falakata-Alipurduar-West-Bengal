@@ -35,13 +35,13 @@ The project followed a basic GIS-based mapping workflow:
 4. **Spatial Data Management:** Organizing and managing the mapping-related spatial information.
 5. **Final Output:** Preparing the mapping output for the assigned zone.
 
-![Project Methodology](Images/Falakata GIS Mapping Workflow.png)
+![Project Methodology](Images/Falakata_GIS_Mapping_Workflow.png)
 
 ## 6. Mapping Activities
 
 The work focused on large-scale spatial mapping and associated GIS-based spatial-data workflows within the assigned project area.
 
-![Mapping Activities](images/Mapping_activities.jpg)
+![Mapping Activities](Images/Mapping_activities.jpg)
 
 ## 7. Assigned Zone
 
@@ -52,13 +52,13 @@ The work focused on large-scale spatial mapping and associated GIS-based spatial
 
 The project involved GIS-based workflows associated with spatial mapping and the organization of geospatial information.
 
-![Spatial Data Workflow](images/06_spatial_data_workflow.png)
+![Spatial Data Workflow](Images/06_spatial_data_workflow.png)
 
 ## 9. Final Mapping Output
 
 The final section will present screenshots of the mapping work completed for the assigned zone.
 
-![Final Mapping Output](images/Final_map.jpg)
+![Final Mapping Output](Images/Final_map.jpg)
 ## 10. Software and Technologies
 
 - GIS Software: Arcmap,Agisoft MetashAape
