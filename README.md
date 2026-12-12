@@ -23,7 +23,7 @@ The study area is Falakata, located in Alipurduar district, West Bengal, India.
 
 The project involved working with spatial data and relevant reference materials for large-scale mapping.
 
-![Reference Materials](images/02_reference_materials.png)
+![Reference Materials](Images/Zone_18.jpg)
 
 ## 5. Methodology
 
