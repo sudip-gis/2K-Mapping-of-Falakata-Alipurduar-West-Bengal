@@ -17,7 +17,7 @@ I contributed to the mapping activities and was assigned **Zone No. 18**.
 
 The study area is Falakata, located in Alipurduar district, West Bengal, India.
 
-![Study Area](images/01_study_area.png)
+![Study Area](Images/Falakata_study_area.png)
 
 ## 4. Data and Reference Materials
 
@@ -35,20 +35,19 @@ The project followed a basic GIS-based mapping workflow:
 4. **Spatial Data Management:** Organizing and managing the mapping-related spatial information.
 5. **Final Output:** Preparing the mapping output for the assigned zone.
 
-![Project Methodology](images/03_project_methodology.png)
+![Project Methodology](Images/Falakata GIS Mapping Workflow.png)
 
 ## 6. Mapping Activities
 
 The work focused on large-scale spatial mapping and associated GIS-based spatial-data workflows within the assigned project area.
 
-![Mapping Activities](images/04_mapping_activities.png)
+![Mapping Activities](images/Mapping_activities.jpg)
 
 ## 7. Assigned Zone
 
 **Assigned Zone: Zone No. 18**
 
-![Zone 18](images/05_zone_18.png)
-
+![Zone 18](Images/Zone_18.jpg)
 ## 8. GIS-Based Spatial Data Workflow
 
 The project involved GIS-based workflows associated with spatial mapping and the organization of geospatial information.
@@ -59,11 +58,10 @@ The project involved GIS-based workflows associated with spatial mapping and the
 
 The final section will present screenshots of the mapping work completed for the assigned zone.
 
-![Final Mapping Output](images/07_final_mapping_output.png)
-
+![Final Mapping Output](images/Final_map.jpg)
 ## 10. Software and Technologies
 
-- GIS Software: [Add the software you actually used]
+- GIS Software: Arcmap,Agisoft MetashAape
 - Spatial Data: Project-related geospatial datasets
 - Mapping: Large-scale GIS-based spatial mapping
 
